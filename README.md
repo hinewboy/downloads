@@ -1,3 +1,3 @@
 # downloads
 
-Mirror for installers referenced on https://x.978021.xyz (Chrome offline installer, v2rayN Windows).
+Mirror files for https://x.978021.xyz downloads.
